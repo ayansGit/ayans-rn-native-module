@@ -3,6 +3,7 @@
     "target": "ES2019",
     "module": "CommonJS",
     "declaration": true,
+    "declarationDir": "lib",
     "outDir": "lib",
     "strict": true,
     "esModuleInterop": true

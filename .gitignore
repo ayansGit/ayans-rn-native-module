@@ -24,6 +24,7 @@ example/yarn-error.log
 example/yarn.lock
 example/.vscode/
 example/vendor/bundle/
+lib/
 
 #example app
 # OSX
