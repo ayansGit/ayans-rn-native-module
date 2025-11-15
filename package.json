@@ -1,0 +1,11 @@
+{
+  "name": "ayans-rn-native-module",
+  "version": "0.0.1",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "echo 'no build yet'",
+    "test": "echo 'no tests yet'"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace "com.ayansnativemodule"   // <- keep your chosen reverse-DNS package name
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 21
+        targetSdk 34
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    // Optional: if you later add Kotlin files, enable Kotlin options here.
+    // kotlinOptions { jvmTarget = "11" }
+}
+
+dependencies {
+    // It's okay to reference React Native to let the module compile against RN APIs.
+    // You can also use compileOnly if you want to enforce peerDependency behavior.
+    implementation 'com.facebook.react:react-native:+'
+}
